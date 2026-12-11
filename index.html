@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>VidaNova · Clínica Médica em Muriaé</title>
+<meta name="description" content="Clínica médica em Muriaé com 12 especialidades, 40 minutos por consulta e agendamento online. Cuidado que escuta." />
+<meta name="theme-color" content="#321437" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700&family=Geist:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23321437'/%3E%3Cpath d='M9 21V11l7 10V11l7 10' fill='none' stroke='%23FBFAF7' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+</head>
+<body>
+
+<!-- ================= ÍCONES ================= -->
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20.5S4 15.8 4 10.5A4.5 4.5 0 0 1 12 7.7a4.5 4.5 0 0 1 8 2.8c0 5.3-8 10-8 10z"/></symbol>
+  <symbol id="i-pulse" viewBox="0 0 24 24"><path d="M2 12h4l2.2-5.2 3.4 10.4L14 12h8"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.6 2.6M15.4 15.4 18 18M18 6l-2.6 2.6M8.6 15.4 6 18"/></symbol>
+  <symbol id="i-baby" viewBox="0 0 24 24"><circle cx="12" cy="9" r="4.2"/><path d="M5 21c1.6-3.6 4-5.2 7-5.2s5.4 1.6 7 5.2"/></symbol>
+  <symbol id="i-brain" viewBox="0 0 24 24"><path d="M10 4a3 3 0 0 0-3 3 3 3 0 0 0 0 5 3 3 0 0 0 3 4h1V4h-1zM14 4a3 3 0 0 1 3 3 3 3 0 0 1 0 5 3 3 0 0 1-3 4h-1V4h1z"/></symbol>
+  <symbol id="i-bone" viewBox="0 0 24 24"><path d="M8.4 10.4a2.4 2.4 0 1 1 2-4l5.2 5.2a2.4 2.4 0 1 1 2 4 2.4 2.4 0 1 1-2 4l-5.2-5.2a2.4 2.4 0 1 1-2-4z"/></symbol>
+  <symbol id="i-hand" viewBox="0 0 24 24"><path d="M8.5 12.5V6.8a1.6 1.6 0 0 1 3.2 0v4.4M11.7 10.5V5.6a1.6 1.6 0 0 1 3.2 0v5.4M14.9 11V7.6a1.6 1.6 0 0 1 3.2 0V14a6 6 0 0 1-6 6h-.8a5 5 0 0 1-5-5v-2.6a1.6 1.6 0 0 1 3.2 0"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.5 12S6 6.2 12 6.2 21.5 12 21.5 12 18 17.8 12 17.8 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.6"/></symbol>
+  <symbol id="i-wind" viewBox="0 0 24 24"><path d="M3 8h10.5a2.8 2.8 0 1 0-2.8-2.8M3 12.4h14.6a2.8 2.8 0 1 1-2.8 2.8M3 16.8h7.6"/></symbol>
+  <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3.2s6 6.6 6 10.2a6 6 0 0 1-12 0c0-3.6 6-10.2 6-10.2z"/></symbol>
+  <symbol id="i-smile" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.8"/><path d="M8.4 14a4.2 4.2 0 0 0 7.2 0M9.2 9.6h.01M14.8 9.6h.01"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3.2l2.7 5.9 6.3.6-4.8 4.3 1.4 6.2L12 17l-5.6 3.2 1.4-6.2L3 9.7l6.3-.6L12 3.2z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M4.5 12.5 9.5 17.5 19.5 6.5"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12.02 2.5a9.4 9.4 0 0 0-8 14.3L2.5 21.5l4.8-1.5a9.4 9.4 0 1 0 4.72-17.5zm5.3 13.2c-.24.66-1.4 1.28-1.94 1.32-.5.05-1.1.05-1.75-.15a12.4 12.4 0 0 1-4.2-2.72 10.2 10.2 0 0 1-2.1-3.2c-.22-.55-.22-1.1.02-1.55.2-.4.55-.8.82-1.05.24-.22.55-.24.8-.2.24.05.4.05.58.45.2.45.68 1.6.74 1.72.06.12.1.26.02.42-.08.16-.16.28-.32.44-.16.16-.34.36-.24.6.36.78.9 1.4 1.6 1.95.6.48 1.2.72 1.5.84.22.1.36.08.5-.06.14-.16.6-.7.76-.94.16-.24.32-.2.54-.12.22.08 1.4.66 1.64.78.24.12.4.18.46.28.06.1.06.6-.18 1.26z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3.5h3l1.6 4-2 1.4a12 12 0 0 0 6.5 6.5l1.4-2 4 1.6v3a2 2 0 0 1-2.2 2A17.5 17.5 0 0 1 3 5.7 2 2 0 0 1 5 3.5z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2.6" y="5" width="18.8" height="14" rx="2.4"/><path d="m3.5 7 8.5 6 8.5-6"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5.4l3.4 2"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></symbol>
+</svg>
+
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+<div class="progress" id="progress"></div>
+
+<!-- ================= HEADER ================= -->
+<header class="header" id="header">
+  <div class="wrap header__inner">
+    <a class="logo" href="#inicio" aria-label="VidaNova Clínica Médica">
+      <span class="logo__mark">
+        <svg viewBox="0 0 40 40" aria-hidden="true">
+          <path d="M20 36c0-8.8 7.2-16 16-16v16H20z" fill="currentColor" opacity="0.2"/>
+          <path d="M20 36A16 16 0 0 1 4 20 16 16 0 0 1 20 4a16 16 0 0 1 16 16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M12 20h4l2.5-5.5 3.5 11 2.5-5.5h4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </span>
+      <span class="logo__text">
+        <span class="logo__name">VidaNova</span>
+        <span class="logo__sub">Clínica · Muriaé</span>
+      </span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Navegação principal">
+      <a href="#inicio" class="nav__link is-active">Início</a>
+      <a href="#especialidades" class="nav__link">Especialidades</a>
+      <a href="#sobre" class="nav__link">Sobre</a>
+      <a href="#equipe" class="nav__link">Equipe</a>
+      <a href="#depoimentos" class="nav__link">Depoimentos</a>
+      <a href="#contato" class="nav__link">Contato</a>
+    </nav>
+
+    <a href="#agendar" class="btn btn--primary header__cta">
+      <span>Agendar</span>
+      <svg class="ico"><use href="#i-arrow"/></svg>
+    </a>
+
+    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <!-- ================= HERO ================= -->
+  <section class="hero" id="inicio">
+    <!-- Carrossel de Fundo + Overlay de cor -->
+    <div class="hero__slider">
+      <div class="hero__slide is-active"></div>
+      <div class="hero__slide"></div>
+      <div class="hero__slide"></div>
+      <div class="hero__overlay"></div>
+    </div>
+
+    <!-- Elementos de Fundo Orgânicos -->
+    <div class="hero__blob hero__blob--1"></div>
+    <div class="hero__blob hero__blob--2"></div>
+    <div class="hero__lines" aria-hidden="true">
+      <span></span><span></span><span></span><span></span>
+    </div>
+    
+    <div class="wrap hero__inner">
+      <div class="hero__meta">
+        <span class="hero__num">01 /</span>
+        <span class="hero__label">Clínica médica integrada</span>
+        <span class="hero__loc">Muriaé · MG</span>
+      </div>
+
+      <div class="hero__copy">
+        <h1 class="hero__title">
+          <span class="line"><span class="line__in">Cuidar é</span></span>
+          <span class="line"><span class="line__in"><em class="typewriter">escutar</em> com</span></span>
+          <span class="line"><span class="line__in">atenção.</span></span>
+        </h1>
+        <p class="hero__lead">
+          Doze especialidades, quarenta minutos por consulta e um time que
+          acompanha você por inteiro. A VidaNova é uma clínica feita para
+          o tempo do paciente — não para o da fila.
+        </p>
+
+        <div class="hero__actions">
+          <a href="#agendar" class="btn btn--primary magnetic">
+            <span>Agendar consulta</span>
+            <svg class="ico"><use href="#i-arrow"/></svg>
+          </a>
+          <a href="https://wa.me/5532998124400" target="_blank" rel="noopener" class="btn btn--line">
+            <svg class="ico"><use href="#i-wa"/></svg>
+            <span>Falar no WhatsApp</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Selo Giratório (Badge) -->
+      <div class="hero__badge-wrap">
+        <div class="hero__badge">
+          <svg viewBox="0 0 100 100" class="hero__badge-text">
+            <path id="curve" d="M 50, 50 m -37, 0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0" fill="transparent" />
+            <text><textPath href="#curve">Cuidado Humano ✦ Tecnologia ✦ Cuidado Humano ✦</textPath></text>
+          </svg>
+          <div class="hero__badge-icon">
+            <svg class="ico"><use href="#i-heart"/></svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cards Flutuantes de UI -->
+      <div class="hero__floating-ui">
+        <div class="ui-card ui-card--agenda">
+          <div class="ui-card__header">
+            <span class="ui-dot ui-dot--green"></span>
+            <span>Agenda Aberta</span>
+          </div>
+          <div class="ui-card__body">
+            <b>Hoje, 14:30</b>
+            <span>Dra. Helena Marques</span>
+            <span class="ui-tag">Cardiologia</span>
+          </div>
+        </div>
+
+        <div class="ui-card ui-card--status">
+          <div class="ui-status-icon">
+            <svg class="ico"><use href="#i-pulse"/></svg>
+          </div>
+          <div>
+            <b>Pronto Atendimento</b>
+            <span>Tempo de espera: ~5 min</span>
+          </div>
+        </div>
+      </div>
+
+      <aside class="hero__stats">
+        <div class="stat">
+          <span class="stat__num" data-count="12">12</span>
+          <span class="stat__label">especialidades<br>no mesmo endereço</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num" data-count="40">40</span>
+          <span class="stat__label">minutos<br>por consulta</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num">4,9<small>/5</small></span>
+          <span class="stat__label">avaliação<br>dos pacientes</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num" data-count="2000" data-suffix="+">2k+</span>
+          <span class="stat__label">pessoas<br>acompanhadas</span>
+        </div>
+      </aside>
+    </div>
+
+    <a href="#especialidades" class="hero__scroll" aria-label="Rolar para especialidades">
+      <span>ver especialidades</span>
+      <svg class="ico"><use href="#i-arrow-down"/></svg>
+    </a>
+  </section>
+
+  <!-- ================= MARQUEE ================= -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Atendimento humanizado</span><i>✦</i>
+      <span>Consulta de 40 minutos</span><i>✦</i>
+      <span>Laudos em 24h</span><i>✦</i>
+      <span>12 especialidades</span><i>✦</i>
+      <span>Muriaé e região</span><i>✦</i>
+      <span>Atendimento humanizado</span><i>✦</i>
+      <span>Consulta de 40 minutos</span><i>✦</i>
+      <span>Laudos em 24h</span><i>✦</i>
+      <span>12 especialidades</span><i>✦</i>
+      <span>Muriaé e região</span><i>✦</i>
+    </div>
+  </div>
+
+  <!-- ================= ESPECIALIDADES ================= -->
+  <section class="section section--spec" id="especialidades">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <div class="sec-head__meta">
+          <span class="sec-num">02</span>
+          <span class="eyebrow">Especialidades</span>
+        </div>
+        <h2 class="sec-head__title">Um time inteiro,<br><em>em um só lugar.</em></h2>
+        <p class="sec-head__lead">
+          Cada especialista conversa com os outros. Seu histórico, exames
+          e retorno ficam num só prontuário — você não repete a mesma
+          história em cada porta.
+        </p>
+      </header>
+
+      <div class="specs">
+        <article class="spec reveal">
+          <div class="spec__head">
+            <span class="spec__num">01</span>
+            <span class="spec__ico"><svg class="ico"><use href="#i-pulse"/></svg></span>
+          </div>
+          <h3>Clínica Geral</h3>
+          <p>Porta de entrada do cuidado: avaliação completa, prevenção e acompanhamento em todas as fases da vida.</p>
+          <ul class="spec__tags">
+            <li>Retorno em 7 dias</li>
+            <li>40 min</li>
+          </ul>
+          <div class="spec__foot">
+            <span class="spec__price">a partir de <b>R$ 290</b></span>
+            <a href="#agendar" class="spec__link">Agendar <svg class="ico"><use href="#i-arrow"/></svg></a>
+          </div>
+        </article>
+
+        <article class="spec reveal">
+          <div class="spec__head">
+            <span class="spec__num">02</span>
+            <span class="spec__ico"><svg class="ico"><use href="#i-heart"/></svg></span>
+          </div>
+          <h3>Cardiologia</h3>
+          <p>Diagnóstico cardiovascular com eletrocardiograma digital e acompanhamento contínuo.</p>
+          <ul class="spec__tags"><li>ECG no mesmo dia</li><li>Laudo 24h</li></ul>
+          <div class="spec__foot">
+            <span class="spec__price">a partir de <b>R$ 420</b></span>
+            <a href="#agendar" class="spec__link">Agendar <svg class="ico"><use href="#i-arrow"/></svg></a>
+          </div>
+        </article>
+
+        <article class="spec reveal">
+          <div class="spec__head">
+            <span class="spec__num">03</span>
+            <span class="spec__ico"><svg class="ico"><use href="#i-spark"/></svg></span>
+          </div>
+          <h3>Dermatologia</h3>
+          <p>Saúde da pele, cabelos e unhas com dermatoscopia digital e planos personalizados.</p>
+          <ul class="spec__tags"><li>Mapeamento de pintas</li><li>Procedimentos</li></ul>
+          <div class="spec__foot">
+            <span class="spec__price">a partir de <b>R$ 380</b></span>
+            <a href="#agendar" class="spec__link">Agendar <svg class="ico"><use href="#i-arrow"/></svg></a>
+          </div>
+        </article>
+
+        <article class="spec reveal">
+          <div class="spec__head">
+            <span class="spec__num">04</span>
+            <span class="spec__ico"><svg class="ico"><use href="#i-baby"/></svg></span>
+          </div>
+          <h3>Pediatria</h3>
+          <p>Acompanhamento do crescimento e desenvolvimento infantil, com acolhimento para toda a família.</p>
+          <ul class="spec__tags"><li>Puericultura</li><li>Vacinação</li></ul>
+          <div class="spec__foot">
+            <span class="spec__price">a partir de <b>R$ 320</b></span>
+            <a href="#agendar" class="spec__link">Agendar <svg class="ico"><use href="#i-arrow"/></svg></a>
+          </div>
+        </article>
+
+        <article class="spec reveal">
+          <div class="spec__head">
+            <span class="spec__num">05</span>
+            <span class="spec__ico"><svg class="ico"><use href="#i-brain"/></svg></span>
+          </div>
+          <h3>Neurologia</h3>
+          <p>Investigação de cefaleias, sono, memória e distúrbios neurológicos com exames de imagem.</p>
+          <ul class="spec__tags"><li>Avaliação de sono</li><li>Laudos 48h</li></ul>
+          <div class="spec__foot">
+            <span class="spec__price">a partir de <b>R$ 450</b></span>
+            <a href="#agendar" class="spec__link">Agendar <svg class="ico"><use href="#i-arrow"/></svg></a>
+          </div>
+        </article>
+
+        <article class="spec reveal">
+          <div class="spec__head">
+            <span class="spec__num">06</span>
+            <span class="spec__ico"><svg class="ico"><use href="#i-bone"/></svg></span>
+          </div>
+          <h3>Ortopedia</h3>
+          <p>Tratamento de dores articulares, coluna e lesões esportivas com reabilitação integrada.</p>
+          <ul class="spec__tags"><li>Fisioterapia</li><li>Infiltrações</li></ul>
+          <div class="spec__foot">
+            <span class="spec__price">a partir de <b>R$ 400</b></span>
+            <a href="#agendar" class="spec__link">Agendar <svg class="ico"><use href="#i-arrow"/></svg></a>
+          </div>
+        </article>
+
+        <article class="spec reveal">
+          <div class="spec__head">
+            <span class="spec__num">07</span>
+            <span class="spec__ico"><svg class="ico"><use href="#i-hand"/></svg></span>
+          </div>
+          <h3>Ginecologia</h3>
+          <p>Saúde da mulher em todas as fases, com pré-natal humanizado e planejamento familiar.</p>
+          <ul class="spec__tags"><li>Pré-natal</li><li>Ultrassom</li></ul>
+          <div class="spec__foot">
+            <span class="spec__price">a partir de <b>R$ 390</b></span>
+            <a href="#agendar" class="spec__link">Agendar <svg class="ico"><use href="#i-arrow"/></svg></a>
+          </div>
+        </article>
+
+        <article class="spec reveal">
+          <div class="spec__head">
+            <span class="spec__num">08</span>
+            <span class="spec__ico"><svg class="ico"><use href="#i-eye"/></svg></span>
+          </div>
+          <h3>Oftalmologia</h3>
+          <p>Exames de refração, pressão intraocular e acompanhamento da visão em todas as idades.</p>
+          <ul class="spec__tags"><li>Fundo de olho</li><li>Retorno incluso</li></ul>
+          <div class="spec__foot">
+            <span class="spec__price">a partir de <b>R$ 340</b></span>
+            <a href="#agendar" class="spec__link">Agendar <svg class="ico"><use href="#i-arrow"/></svg></a>
+          </div>
+        </article>
+
+        <article class="spec reveal">
+          <div class="spec__head">
+            <span class="spec__num">09</span>
+            <span class="spec__ico"><svg class="ico"><use href="#i-wind"/></svg></span>
+          </div>
+          <h3>Pneumologia</h3>
+          <p>Controle de asma, bronquite e apneia do sono com espirometria computadorizada.</p>
+          <ul class="spec__tags"><li>Espirometria</li><li>Teste de alergia</li></ul>
+          <div class="spec__foot">
+            <span class="spec__price">a partir de <b>R$ 400</b></span>
+            <a href="#agendar" class="spec__link">Agendar <svg class="ico"><use href="#i-arrow"/></svg></a>
+          </div>
+        </article>
+
+        <article class="spec reveal">
+          <div class="spec__head">
+            <span class="spec__num">10</span>
+            <span class="spec__ico"><svg class="ico"><use href="#i-drop"/></svg></span>
+          </div>
+          <h3>Endocrinologia</h3>
+          <p>Diabetes, tireoide, hormônios e emagrecimento com plano metabólico individualizado.</p>
+          <ul class="spec__tags"><li>Bioimpedância</li><li>Plano alimentar</li></ul>
+          <div class="spec__foot">
+            <span class="spec__price">a partir de <b>R$ 410</b></span>
+            <a href="#agendar" class="spec__link">Agendar <svg class="ico"><use href="#i-arrow"/></svg></a>
+          </div>
+        </article>
+
+        <article class="spec reveal">
+          <div class="spec__head">
+            <span class="spec__num">11</span>
+            <span class="spec__ico"><svg class="ico"><use href="#i-smile"/></svg></span>
+          </div>
+          <h3>Odontologia</h3>
+          <p>Clínica odontológica completa: prevenção, estética dental, clareamento e implantes.</p>
+          <ul class="spec__tags"><li>Clareamento</li><li>Implantes</li></ul>
+          <div class="spec__foot">
+            <span class="spec__price">a partir de <b>R$ 300</b></span>
+            <a href="#agendar" class="spec__link">Agendar <svg class="ico"><use href="#i-arrow"/></svg></a>
+          </div>
+        </article>
+
+        <article class="spec reveal">
+          <div class="spec__head">
+            <span class="spec__num">12</span>
+            <span class="spec__ico"><svg class="ico"><use href="#i-star"/></svg></span>
+          </div>
+          <h3>Estética Avançada</h3>
+          <p>Protocolos de rejuvenescimento e bem-estar conduzidos por médicos especializados.</p>
+          <ul class="spec__tags"><li>Laser</li><li>Bioestimuladores</li></ul>
+          <div class="spec__foot">
+            <span class="spec__price">a partir de <b>R$ 350</b></span>
+            <a href="#agendar" class="spec__link">Agendar <svg class="ico"><use href="#i-arrow"/></svg></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SOBRE ================= -->
+  <section class="section section--alt about" id="sobre">
+    <div class="wrap about__inner">
+      <div class="about__copy reveal">
+        <div class="sec-head__meta">
+          <span class="sec-num">03</span>
+          <span class="eyebrow">Sobre a VidaNova</span>
+        </div>
+        <h2 class="sec-head__title">A clínica feita<br>em volta <em>do paciente.</em></h2>
+        <p>
+          Nascemos em Muriaé com uma ideia simples: consulta não é linha de
+          produção. Reservamos quarenta minutos com cada paciente, integramos
+          exames e histórico num só lugar e mantemos a mesma equipe
+          acompanhando você ao longo do tempo.
+        </p>
+        <p>
+          Nossa estrutura reúne diagnóstico digital, prontuário eletrônico e
+          uma equipe multidisciplinar que conversa entre si — para que você
+          não precise repetir a mesma história em cada porta.
+        </p>
+        <a href="#agendar" class="btn btn--primary">
+          <span>Quero ser paciente VidaNova</span>
+          <svg class="ico"><use href="#i-arrow"/></svg>
+        </a>
+      </div>
+
+      <div class="about__list">
+        <div class="about__item reveal">
+          <span class="about__num">/01</span>
+          <div>
+            <b>40 minutos</b>
+            <p>por consulta, sem pressa</p>
+          </div>
+        </div>
+        <div class="about__item reveal">
+          <span class="about__num">/02</span>
+          <div>
+            <b>24 horas</b>
+            <p>para laudos de exames</p>
+          </div>
+        </div>
+        <div class="about__item reveal">
+          <span class="about__num">/03</span>
+          <div>
+            <b>100% equipe própria</b>
+            <p>médicos fixos, sem rotatividade</p>
+          </div>
+        </div>
+        <div class="about__item reveal">
+          <span class="about__num">/04</span>
+          <div>
+            <b>5 cidades atendidas</b>
+            <p>Muriaé, Cataguases, Leopoldina, Miraí e Além Paraíba</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EQUIPE ================= -->
+  <section class="section team-sec" id="equipe">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <div class="sec-head__meta">
+          <span class="sec-num">04</span>
+          <span class="eyebrow">Equipe médica</span>
+        </div>
+        <h2 class="sec-head__title">Quem <em>cuida</em> de você.</h2>
+        <p class="sec-head__lead">
+          Especialistas com formação sólida, escuta atenta e a mesma missão:
+          cuidar bem, sempre.
+        </p>
+      </header>
+
+      <div class="team">
+        <article class="doc reveal">
+          <div class="doc__photo"><img src="https://media.base44.com/images/public/6b1c369a7136b3d9ce3f8b3a/1604d2d5cd294627942a68295262084d_generated_ed9acaac.png" alt="Dra. Helena Marques" loading="lazy" /></div>
+          <div class="doc__body">
+            <span class="doc__spec">Cardiologia</span>
+            <h3>Dra. Helena Marques</h3>
+            <p class="doc__crm">CRM-MG 48.221</p>
+            <p>Cardiologista com 16 anos de experiência em prevenção cardiovascular e hipertensão.</p>
+          </div>
+        </article>
+
+        <article class="doc reveal">
+          <div class="doc__photo"><img src="https://media.base44.com/images/public/6b1c369a7136b3d9ce3f8b3a/35b2fa39a81f5e3f605cff2db5803466_generated_8e7d77e2.png" alt="Dr. Ricardo Almeida" loading="lazy" /></div>
+          <div class="doc__body">
+            <span class="doc__spec">Clínica Geral</span>
+            <h3>Dr. Ricardo Almeida</h3>
+            <p class="doc__crm">CRM-MG 31.774</p>
+            <p>Especialista em medicina de família, com escuta atenta e foco em prevenção.</p>
+          </div>
+        </article>
+
+        <article class="doc reveal">
+          <div class="doc__photo"><img src="https://media.base44.com/images/public/6b1c369a7136b3d9ce3f8b3a/2ca4ed7610354c6bb7a14d818f90b971_generated_ead0e54f.png" alt="Dra. Camila Ferraz" loading="lazy" /></div>
+          <div class="doc__body">
+            <span class="doc__spec">Pediatria</span>
+            <h3>Dra. Camila Ferraz</h3>
+            <p class="doc__crm">CRM-MG 52.108</p>
+            <p>Pediatra dedicada ao acompanhamento do desenvolvimento infantil com acolhimento.</p>
+          </div>
+        </article>
+
+        <article class="doc reveal">
+          <div class="doc__photo"><img src="https://media.base44.com/images/public/6b1c369a7136b3d9ce3f8b3a/ce2bf203d04376c5e0dcb1a762462def_generated_19fcfaef.png" alt="Dr. André Lopes" loading="lazy" /></div>
+          <div class="doc__body">
+            <span class="doc__spec">Ortopedia</span>
+            <h3>Dr. André Lopes</h3>
+            <p class="doc__crm">CRM-MG 44.930</p>
+            <p>Ortopedista com especialização em joelho e medicina esportiva.</p>
+          </div>
+        </article>
+
+        <article class="doc reveal">
+          <div class="doc__photo"><img src="https://media.base44.com/images/public/6b1c369a7136b3d9ce3f8b3a/5f026f51139aa62fef62e7eff281b34a_generated_e6d22a60.png" alt="Dra. Beatriz Nunes" loading="lazy" /></div>
+          <div class="doc__body">
+            <span class="doc__spec">Dermatologia</span>
+            <h3>Dra. Beatriz Nunes</h3>
+            <p class="doc__crm">CRM-MG 57.442</p>
+            <p>Dermatologista focada em saúde da pele e dermatologia estética.</p>
+          </div>
+        </article>
+
+        <article class="doc reveal">
+          <div class="doc__photo"><img src="https://media.base44.com/images/public/6b1c369a7136b3d9ce3f8b3a/b91748ce798b539a0e20ba2eeb134cbf_generated_546de58b.png" alt="Dr. Marcelo Vieira" loading="lazy" /></div>
+          <div class="doc__body">
+            <span class="doc__spec">Neurologia</span>
+            <h3>Dr. Marcelo Vieira</h3>
+            <p class="doc__crm">CRM-MG 39.615</p>
+            <p>Neurologista com atuação em cefaleias, sono e doenças neurodegenerativas.</p>
+          </div>
+        </article>
+
+        <article class="doc reveal">
+          <div class="doc__photo"><img src="https://media.base44.com/images/public/6b1c369a7136b3d9ce3f8b3a/53519a3876e95a4b506a2ce0c1abf707_generated_622a79b4.png" alt="Dra. Luiza Prado" loading="lazy" /></div>
+          <div class="doc__body">
+            <span class="doc__spec">Ginecologia</span>
+            <h3>Dra. Luiza Prado</h3>
+            <p class="doc__crm">CRM-MG 55.203</p>
+            <p>Ginecologista e obstetra com pré-natal humanizado e planejamento familiar.</p>
+          </div>
+        </article>
+
+        <article class="doc reveal">
+          <div class="doc__photo"><img src="https://media.base44.com/images/public/6b1c369a7136b3d9ce3f8b3a/b4c20c51c0ca76bf7199aaa332bdb404_generated_c183dce0.png" alt="Dr. Thiago Ramos" loading="lazy" /></div>
+          <div class="doc__body">
+            <span class="doc__spec">Odontologia</span>
+            <h3>Dr. Thiago Ramos</h3>
+            <p class="doc__crm">CRO-MG 41.882</p>
+            <p>Cirurgião-dentista especializado em estética dental e implantodontia digital.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= DEPOIMENTOS ================= -->
+  <section class="section section--alt quotes-sec" id="depoimentos">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <div class="sec-head__meta">
+          <span class="sec-num">05</span>
+          <span class="eyebrow">Depoimentos</span>
+        </div>
+        <h2 class="sec-head__title">Histórias de quem<br>é <em>cuidado</em> aqui.</h2>
+      </header>
+
+      <div class="quotes">
+        <figure class="quote reveal">
+          <span class="quote__mark">"</span>
+          <blockquote>Fui atendida pela Dra. Helena com uma calma que eu nunca tinha visto. Saí da consulta entendendo cada exame do meu coração.</blockquote>
+          <figcaption><b>Marina Ribeiro</b><span>Cardiologia · Muriaé</span></figcaption>
+        </figure>
+        <figure class="quote reveal">
+          <span class="quote__mark">"</span>
+          <blockquote>A estrutura é impecável e a Dra. Camila tem uma paciência enorme com meu filho. Virou a pediatra da família.</blockquote>
+          <figcaption><b>Juliana Prado</b><span>Pediatria · Muriaé</span></figcaption>
+        </figure>
+        <figure class="quote reveal">
+          <span class="quote__mark">"</span>
+          <blockquote>Consegui agendar pelo site em dois minutos e o Dr. André resolveu uma dor no joelho que me acompanhava há meses.</blockquote>
+          <figcaption><b>Carlos Eduardo</b><span>Ortopedia · Cataguases</span></figcaption>
+        </figure>
+        <figure class="quote reveal">
+          <span class="quote__mark">"</span>
+          <blockquote>Investiguei minhas crises de enxaqueca com o Dr. Marcelo. Hoje tenho um plano que funciona e acompanhamento de verdade.</blockquote>
+          <figcaption><b>Paulo Henrique</b><span>Neurologia · Além Paraíba</span></figcaption>
+        </figure>
+        <figure class="quote reveal">
+          <span class="quote__mark">"</span>
+          <blockquote>O tratamento com a Dra. Beatriz mudou minha relação com a minha pele. Cada retorno tem foto comparativa e evolução clara.</blockquote>
+          <figcaption><b>Aline Souza</b><span>Dermatologia · Miraí</span></figcaption>
+        </figure>
+        <figure class="quote reveal">
+          <span class="quote__mark">"</span>
+          <blockquote>Atendimento pontual, sem fila e com explicações claras. O Dr. Ricardo acompanha minha saúde há dois anos.</blockquote>
+          <figcaption><b>Rafael Moreira</b><span>Clínica Geral · Leopoldina</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= AGENDAMENTO ================= -->
+  <section class="section booking" id="agendar">
+    <div class="wrap booking__inner">
+      <div class="booking__copy reveal">
+        <div class="sec-head__meta">
+          <span class="sec-num">06</span>
+          <span class="eyebrow">Agendamento</span>
+        </div>
+        <h2 class="sec-head__title">Marque sua<br>consulta <em>em minutos.</em></h2>
+        <p>Escolha especialidade, profissional e horário. Enviamos a confirmação por WhatsApp com as orientações de preparo.</p>
+        <ul class="checklist">
+          <li><span>01</span> Confirmação no mesmo dia</li>
+          <li><span>02</span> Cancelamento gratuito até 24h antes</li>
+          <li><span>03</span> Convênios e particular</li>
+        </ul>
+        <div class="booking__help">
+          <svg class="ico ico--lg"><use href="#i-phone"/></svg>
+          <div>
+            <b>Prefere falar com a gente?</b>
+            <span>(32) 3721-4400 · WhatsApp (32) 99812-4400</span>
+          </div>
+        </div>
+      </div>
+
+      <form class="form reveal" id="bookingForm" novalidate>
+        <div class="form__row">
+          <label class="field">
+            <span>Nome completo</span>
+            <input type="text" name="nome" id="nome" placeholder="Como podemos te chamar?" required autocomplete="name" />
+          </label>
+          <label class="field">
+            <span>Telefone / WhatsApp</span>
+            <input type="tel" name="telefone" id="telefone" placeholder="(32) 99999-9999" required autocomplete="tel" />
+          </label>
+        </div>
+
+        <label class="field">
+          <span>E-mail</span>
+          <input type="email" name="email" id="email" placeholder="voce@email.com" required autocomplete="email" />
+        </label>
+
+        <div class="form__row">
+          <label class="field">
+            <span>Especialidade</span>
+            <select name="especialidade" id="especialidade" required>
+              <option value="">Selecione…</option>
+              <option>Clínica Geral</option>
+              <option>Cardiologia</option>
+              <option>Dermatologia</option>
+              <option>Pediatria</option>
+              <option>Neurologia</option>
+              <option>Ortopedia</option>
+              <option>Ginecologia</option>
+              <option>Oftalmologia</option>
+              <option>Pneumologia</option>
+              <option>Endocrinologia</option>
+              <option>Odontologia</option>
+              <option>Estética Avançada</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Profissional</span>
+            <select name="profissional" id="profissional">
+              <option value="">Escolha a especialidade primeiro</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="form__row">
+          <label class="field">
+            <span>Data</span>
+            <input type="date" name="data" id="data" required />
+          </label>
+          <label class="field">
+            <span>Horário</span>
+            <select name="horario" id="horario" required>
+              <option value="">Selecione…</option>
+            </select>
+          </label>
+        </div>
+
+        <label class="field">
+          <span>Observações <em>(opcional)</em></span>
+          <textarea name="observacoes" id="observacoes" rows="3" placeholder="Conte brevemente o motivo da consulta"></textarea>
+        </label>
+
+        <p class="form__error" id="formError" role="alert" hidden></p>
+
+        <button type="submit" class="btn btn--primary btn--block" id="submitBtn">
+          <span>Confirmar agendamento</span>
+          <svg class="ico"><use href="#i-arrow"/></svg>
+        </button>
+        <p class="form__note">Ao confirmar, abrimos o WhatsApp com os dados para a recepção finalizar o horário.</p>
+      </form>
+
+      <div class="success" id="success" hidden>
+        <span class="success__mark">✓</span>
+        <h3>Pedido enviado.</h3>
+        <p id="successText"></p>
+        <div class="success__actions">
+          <a href="#inicio" class="btn btn--line" id="newBooking">Fazer outro agendamento</a>
+          <a href="https://wa.me/5532998124400" target="_blank" rel="noopener" class="btn btn--primary">
+            <svg class="ico"><use href="#i-wa"/></svg><span>WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTATO ================= -->
+  <section class="section section--alt contact-sec" id="contato">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <div class="sec-head__meta">
+          <span class="sec-num">07</span>
+          <span class="eyebrow">Contato</span>
+        </div>
+        <h2 class="sec-head__title">Onde nos<br><em>encontrar.</em></h2>
+        <p class="sec-head__lead">No coração de Muriaé, com estacionamento próprio e acesso adaptado.</p>
+      </header>
+
+      <div class="contact">
+        <div class="contact__list">
+          <a class="contact__item reveal" href="https://wa.me/5532998124400" target="_blank" rel="noopener">
+            <span class="contact__num">01</span>
+            <div>
+              <span class="contact__label">WhatsApp</span>
+              <b>(32) 99812-4400</b>
+            </div>
+            <svg class="ico"><use href="#i-arrow"/></svg>
+          </a>
+          <a class="contact__item reveal" href="tel:+553237214400">
+            <span class="contact__num">02</span>
+            <div>
+              <span class="contact__label">Telefone</span>
+              <b>(32) 3721-4400</b>
+            </div>
+            <svg class="ico"><use href="#i-arrow"/></svg>
+          </a>
+          <a class="contact__item reveal" href="mailto:contato@vidanova.med.br">
+            <span class="contact__num">03</span>
+            <div>
+              <span class="contact__label">E-mail</span>
+              <b>contato@vidanova.med.br</b>
+            </div>
+            <svg class="ico"><use href="#i-arrow"/></svg>
+          </a>
+          <div class="contact__item reveal">
+            <span class="contact__num">04</span>
+            <div>
+              <span class="contact__label">Endereço</span>
+              <b>Av. Dr. Passos, 480 · Centro<br>Muriaé · MG · 36880-000</b>
+            </div>
+          </div>
+          <div class="contact__item reveal">
+            <span class="contact__num">05</span>
+            <div>
+              <span class="contact__label">Horários</span>
+              <b>Seg–Sex · 08h às 19h<br>Sábado · 08h às 13h</b>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact__map reveal">
+          <iframe
+            title="Mapa da VidaNova Clínica Médica"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=-42.3864%2C-21.1426%2C-42.3464%2C-21.1226&amp;layer=mapnik&amp;marker=-21.1326%2C-42.3664"
+            loading="lazy"></iframe>
+          <a class="contact__mapLink" href="https://www.openstreetmap.org/?mlat=-21.1326&amp;mlon=-42.3664#map=15/-21.1326/-42.3664" target="_blank" rel="noopener">
+            Abrir no mapa <svg class="ico"><use href="#i-arrow"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <div class="footer__brand">
+      <a class="logo" href="#inicio">
+        <span class="logo__mark">
+          <svg viewBox="0 0 40 40" aria-hidden="true">
+            <path d="M20 36c0-8.8 7.2-16 16-16v16H20z" fill="currentColor" opacity="0.2"/>
+            <path d="M20 36A16 16 0 0 1 4 20 16 16 0 0 1 20 4a16 16 0 0 1 16 16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M12 20h4l2.5-5.5 3.5 11 2.5-5.5h4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="logo__text">
+          <span class="logo__name">VidaNova</span>
+          <span class="logo__sub">Clínica · Muriaé</span>
+        </span>
+      </a>
+      <p>Cuidado humano com tecnologia de verdade. Atendemos Muriaé, Cataguases, Leopoldina, Miraí e Além Paraíba.</p>
+    </div>
+
+    <nav class="footer__col" aria-label="Navegação do rodapé">
+      <h4>Navegação</h4>
+      <a href="#inicio">Início</a>
+      <a href="#especialidades">Especialidades</a>
+      <a href="#sobre">Sobre nós</a>
+      <a href="#equipe">Equipe médica</a>
+      <a href="#depoimentos">Depoimentos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+
+    <div class="footer__col">
+      <h4>Especialidades</h4>
+      <a href="#especialidades">Clínica Geral</a>
+      <a href="#especialidades">Cardiologia</a>
+      <a href="#especialidades">Dermatologia</a>
+      <a href="#especialidades">Pediatria</a>
+      <a href="#especialidades">Neurologia</a>
+      <a href="#especialidades">Ortopedia</a>
+    </div>
+
+    <div class="footer__col">
+      <h4>Contato</h4>
+      <a href="tel:+553237214400">(32) 3721-4400</a>
+      <a href="https://wa.me/5532998124400" target="_blank" rel="noopener">(32) 99812-4400</a>
+      <a href="mailto:contato@vidanova.med.br">contato@vidanova.med.br</a>
+      <p class="footer__addr">Av. Dr. Passos, 480 · Centro<br>Muriaé · MG · 36880-000</p>
+    </div>
+  </div>
+
+  <div class="wrap footer__bottom">
+    <p>© <span id="year">2026</span> VidaNova Clínica Médica</p>
+    <p>Conteúdo informativo — não substitui uma consulta médica.</p>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5532998124400" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg class="ico"><use href="#i-wa"/></svg>
+</a>
+<button class="to-top" id="toTop" aria-label="Voltar ao topo">
+  <svg class="ico"><use href="#i-arrow-down"/></svg>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
